@@ -1,24 +1,91 @@
+/* Toàn trang */
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 11pt;
-    margin-left: 2em;
-    margin-right: 2em;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    background: #f4f6f9;
+    color: #333;
+    justify-content: flex-start;
+    align-items: flex-start;
+    min-height: 120vh;
+    padding: 50px 20px;
 }
 h1 {
-    color: teal;
+    font-size: 28px;      /* chỉnh cỡ chữ */
+    font-weight: bold;    /* in đậm */
+    color: #006666;
+    margin-bottom: 10px; /* màu chữ */
 }
+/* Container */
+.p {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    max-width: 600px;
+    width: 100%;
+}
+
+/* Giải thích dưới tiêu đề */
+. p {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 13px;
+    color: #555;
+}
+
+/* Label */
 label {
-    float: left;
-    width: 6em;
-    margin-bottom: 0.5em;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+    color: #444;
 }
-input[type="text"], input[type="email"] {
-    width: 15em;
-    margin-left: 0.5em;
-    margin-bottom: 0.5em;
+
+/* Input & Select */
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    transition: border-color 0.3s;
 }
-br {
-    clear: both;
+
+input:focus, select:focus {
+    border-color: #008080;
+    outline: none;
 }
+
+/* Nhóm radio, checkbox */
+.options-group {
+    margin-bottom: 20px;
+}
+.options-group h2 {
+    font-size: 16px;
+    color: #006666;
+    margin-bottom: 10px;
+}
+.options-group label {
+    display: block;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+/* Submit */
 #submit {
-    margin-left: 0.5em; }
+    background: #008080;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    width: 100%;
+    transition: background 0.3s;
+}
+#submit:hover {
+    background: #006666;
+}

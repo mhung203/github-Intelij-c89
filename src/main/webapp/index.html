@@ -6,22 +6,35 @@
     <link rel="stylesheet" href="main.css" type="text/css">
 </head>
 <body>
-<h1>Join our email list</h1>
-<p>To join our email list, enter your name and email address below.</p>
+<h1>Survey</h1>
+<p>If you have a moment, we'd appreciate it if you would fill out this survey.</p> <br>
 
 <form action="emailList" method="post">
     <input type="hidden" name="action" value="add">
 
     <label for="email">Email:</label>
     <input type="email" name="email" id="email" required><br><br>
-
     <label for="firstName">First Name:</label>
     <input type="text" name="firstName" id="firstName" required><br><br>
-
     <label for="lastName">Last Name:</label>
     <input type="text" name="lastName" id="lastName" required><br><br>
-
-    <input type="submit" value="Join Now" id="submit">
+    <label for="birthday"> Date of Birth:</label>
+    <input type="date" name="birthday" id="birthday" required><br><br>
+    <h1> How did you hear about us </h1>
+    <label><input type="radio" name="refernal" value=" search"> Search enginer</label>
+    <label><input type="radio" name="refernal" value=" word"> Word of muth</label>
+    <label><input type="radio" name="refernal" value=" social"> Social Media </label>
+    <label><input type="radio" name="refernal" value=" other"> Others </label><br><br>
+    <h1> Would you like recevie announcements about new CDs and speacial offers </h1>
+    <label><input type="checkbox" name="offer" value="yes"> Yes,I'd like that </label>
+    <label><input type="checkbox" name="offer" value="no"> Yes, please send me email annoucement </label><br><br>
+    <label> Please contact me by: </label>
+    <select id="contact" name="contact">
+        <option value="email"> Email postal mail</option>
+        <option value="emailonly"> Email only</option>
+        <option value="postal"> Post email only </option>
+    </select><br><br>
+    <input type="submit" value="Submit" id="submit">
 </form>
 </body>
 </html>

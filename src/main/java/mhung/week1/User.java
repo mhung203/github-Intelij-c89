@@ -5,14 +5,16 @@ public class User {
     private String firstName;
     private String lastName;
     private String email;
+    private String birthday ;
 
     public User() {
     }
 
-    public User(String firstName, String lastName, String email) {
+    public User(String firstName, String lastName, String email, String birthday) {
         this.firstName = firstName;
         this.lastName = lastName;
         this.email = email;
+        this.birthday = birthday;
     }
 
     // getter và setter
@@ -35,5 +37,10 @@ public class User {
     }
     public void setEmail(String email) {
         this.email = email;
+    }
+    public String getBirthday(){ return birthday;}
+    public void setBirthday(String birthday)
+    {
+        this.birthday = birthday;
     }
 }
