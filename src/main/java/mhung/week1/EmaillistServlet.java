@@ -21,7 +21,7 @@ public class EmaillistServlet extends HttpServlet  {
         else if (action.equals("add")) {
             // get parameters from the request
             String firstName = request.getParameter("firstName");
-            String lastName = request.getParameter("lastName");
+            String lastName = request.getParameter("la         stName");
             String email = request.getParameter("email");
             String birthday = request.getParameter("birthday");
             // store data in User object and save User object in db

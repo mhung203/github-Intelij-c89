@@ -4,13 +4,11 @@
          xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
                              http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
          version="3.1">
-
     <!-- Khai báo Servlet -->
     <servlet>
         <servlet-name>EmaillistServlet</servlet-name>
         <servlet-class>mhung.week1.EmaillistServlet</servlet-class>
     </servlet>
-
     <!-- Mapping URL cho Servlet -->
     <servlet-mapping>
         <servlet-name>EmaillistServlet</servlet-name>
