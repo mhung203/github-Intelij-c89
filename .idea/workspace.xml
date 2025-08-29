@@ -9,13 +9,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d61e7f9a-ced1-4802-83b6-72a23fd73e25" name="Changes" comment="init comit">
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/images.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/mhung/week1/EmaillistServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/mhung/week1/EmaillistServlet.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/index.html" afterDir="false" />
-    </list>
+    <list default="true" id="d61e7f9a-ced1-4802-83b6-72a23fd73e25" name="Changes" comment="init comit" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -223,7 +217,7 @@
       <workItem from="1756131878876" duration="7660000" />
       <workItem from="1756375104928" duration="8214000" />
       <workItem from="1756386728196" duration="1109000" />
-      <workItem from="1756450585670" duration="107000" />
+      <workItem from="1756450585670" duration="1483000" />
     </task>
     <task id="LOCAL-00001" summary="init comit">
       <option name="closed" value="true" />
@@ -345,7 +339,15 @@
       <option name="project" value="LOCAL" />
       <updated>1756386263538</updated>
     </task>
-    <option name="localTasksCounter" value="16" />
+    <task id="LOCAL-00016" summary="init comit">
+      <option name="closed" value="true" />
+      <created>1756450711544</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1756450711545</updated>
+    </task>
+    <option name="localTasksCounter" value="17" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
