@@ -6,18 +6,17 @@
          version="3.1">
     <!-- Khai báo Servlet -->
     <servlet>
-        <servlet-name>EmaillistServlet</servlet-name>
-        <servlet-class>mhung.week1.EmaillistServlet</servlet-class>
+        <servlet-name>SurveyServlet</servlet-name>
+        <servlet-class>mhung.week1.SurveyServlet</servlet-class>
     </servlet>
     <!-- Mapping URL cho Servlet -->
     <servlet-mapping>
-        <servlet-name>EmaillistServlet</servlet-name>
-        <url-pattern>/emailList</url-pattern>
+        <servlet-name>SurveyServlet</servlet-name>
+        <url-pattern>/survey</url-pattern>
     </servlet-mapping>
 
     <!-- Trang mặc định -->
     <welcome-file-list>
         <welcome-file>index.html</welcome-file>
     </welcome-file-list>
-
 </web-app>

@@ -1,41 +1,57 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <meta charset="utf-8">
-    <img src="images.png" alt="Đây là ảnh minh họa" width="100">
-    <title>Murach's Java Servlets and JSP</title>
-    <link rel="stylesheet" href="main.css" type="text/css">
+    <meta charset="UTF-8">
+    <title>Survey</title>
+    <link rel="stylesheet" href="main.css">
 </head>
 <body>
-<h1>Survey</h1>
-<p>If you have a moment, we'd appreciate it if you would fill out this survey.</p> <br>
+<div class="topbar"></div>
+<div class="brand">
+    <img src="images.png" alt="Murach Logo">
+</div>
 
-<form action="emailList" method="post">
-    <input type="hidden" name="action" value="add">
+<div class="container">
+    <h1>Survey</h1>
+    <p>If you have a moment, we'd appreciate it if you would fill out this survey.</p>
 
-    <label for="email">Email:</label>
-    <input type="email" name="email" id="email" required><br><br>
-    <label for="firstName">First Name:</label>
-    <input type="text" name="firstName" id="firstName" required><br><br>
-    <label for="lastName">Last Name:</label>
-    <input type="text" name="lastName" id="lastName" required><br><br>
-    <label for="birthday"> Date of Birth:</label>
-    <input type="date" name="birthday" id="birthday" required><br><br>
-    <h1> How did you hear about us </h1>
-    <label><input type="radio" name="refernal" value=" search"> Search enginer</label>
-    <label><input type="radio" name="refernal" value=" word"> Word of muth</label>
-    <label><input type="radio" name="refernal" value=" social"> Social Media </label>
-    <label><input type="radio" name="refernal" value=" other"> Others </label><br><br>
-    <h1> Would you like recevie announcements about new CDs and speacial offers </h1>
-    <label><input type="checkbox" name="offer" value="yes"> Yes,I'd like that </label>
-    <label><input type="checkbox" name="offer" value="no"> Yes, please send me email annoucement </label><br><br>
-    <label> Please contact me by: </label>
-    <select id="contact" name="contact">
-        <option value="email"> Email postal mail</option>
-        <option value="emailonly"> Email only</option>
-        <option value="postal"> Post email only </option>
-    </select><br><br>
-    <input type="submit" value="Submit" id="submit">
-</form>
+    <form class="form-box" action="survey" method="post">
+        <h3>Your information:</h3>
+        <label>First Name</label>
+        <input type="text" name="firstName">
+
+        <label>Last Name</label>
+        <input type="text" name="lastName">
+
+        <label>Email</label>
+        <input type="email" name="email">
+
+        <label>Date of Birth</label>
+        <input type="date" name="birthday" id="birthday" required>
+
+        <div class="section">
+            <h3>How did you hear about us?</h3>
+            <label><input type="radio" name="hear" value="search" checked> Search engine</label><br>
+            <label><input type="radio" name="hear" value="word"> Word of mouth</label><br>
+            <label><input type="radio" name="hear" value="social"> Social Media</label><br>
+            <label><input type="radio" name="hear" value="other"> Other</label>
+        </div>
+
+        <div class="section">
+            <h3>Would you like to receive announcements about new CDs and special offers?</h3>
+            <label><input type="checkbox" name="announce1" value="yes"> YES, I'd like that.</label><br>
+            <label><input type="checkbox" name="announce2" value="yes"> YES, please send me email announcements.</label>
+        </div>
+
+        <label>Please contact me by:</label>
+        <select name="contact">
+            <option>Email or postal mail</option>
+            <option>Email only</option>
+            <option>Postal mail only</option>
+        </select>
+
+        <input type="submit" value="Join Now" id="submit">
+    </form>
+</div>
 </body>
 </html>

@@ -1,32 +1,29 @@
-<!doctype html>
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<%@ page import="mhung.week1.Survey" %>
 <html>
 <head>
-    <meta charset="utf-8">
-    <title>Murach's Java Servlets and JSP</title>
+    <title>Thank You</title>
     <link rel="stylesheet" href="main.css" type="text/css"/>
 </head>
-
 <body>
-<h1>Thanks for joining our email list</h1>
-
-<p>Here is the information that you entered:</p>
-
-<label>Email:</label>
-<span>${user.email}</span><br>
-<label>First Name:</label>
-<span>${user.firstName}</span><br>
-<label>Last Name:</label>
-<span>${user.lastName}</span><br>
-<label> Date of Birth: </label>
-<span>${user.birthday}</span><br>
-<p>To enter another email address, click on the Back
-    button in your browser or the Return button shown
-    below.</p>
-<form action="" method="get">
-    <input type="hidden" name="action" value="join">
-    <input type="submit" value="Return">
-</form>
+<div class="container">
+    <h1>Thank you for your submission!</h1>
+    <%
+        Survey survey = (Survey) request.getAttribute("survey");
+        if(survey != null) {
+    %>
+    <p>First Name: <%= survey.getFirstName() %></p>
+    <p>Last Name: <%= survey.getLastName() %></p>
+    <p>Email: <%= survey.getEmail() %></p>
+    <p>Date of Birth: <%= survey.getDob() %></p>
+    <p>Heard about us: <%= survey.getHear() %></p>
+    <p>Announcements 1: <%= survey.getAnnounce1() %></p>
+    <p>Announcements 2: <%= survey.getAnnounce2() %></p>
+    <p>Contact method: <%= survey.getContact() %></p>
+    <a href="index.html" class="btn btn-secondary">Back to survey</a>
+    <%
+        }
+    %>
+</div>
 </body>
 </html>
-
-
